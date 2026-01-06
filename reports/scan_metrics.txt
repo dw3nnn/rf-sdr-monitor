@@ -1,0 +1,28 @@
+Spectrum Scan Metrics
+====================
+Frequency coverage: 88.000–108.000 MHz
+Frequency resolution (median bin): 19.53 kHz
+Detection threshold: noise_floor + 10.0 dB
+Overall occupancy (bins above threshold): 14.20%
+
+Top persistent frequencies:
+  88.2344 MHz : 49.2%
+  88.2539 MHz : 49.2%
+  100.7539 MHz : 49.2%
+  100.7344 MHz : 49.2%
+  105.7344 MHz : 49.2%
+  105.7539 MHz : 49.2%
+  98.2539 MHz : 49.2%
+  98.2344 MHz : 49.2%
+  103.2539 MHz : 49.2%
+  103.2344 MHz : 49.2%
+  90.7539 MHz : 49.2%
+  90.7344 MHz : 49.2%
+  93.2344 MHz : 49.2%
+  93.2539 MHz : 49.2%
+  95.7344 MHz : 49.2%
+  95.7539 MHz : 49.2%
+  94.2305 MHz : 48.8%
+  104.2305 MHz : 48.8%
+  88.2930 MHz : 48.8%
+  99.2305 MHz : 48.8%

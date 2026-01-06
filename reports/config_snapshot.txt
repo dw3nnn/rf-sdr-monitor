@@ -1,0 +1,5 @@
+ProjectConfig
+=============
+Scan: f_start=88000000 Hz, f_stop=108000000 Hz, bin=25000 Hz, interval=10s, duration=300s, gain=20 dB
+Prescan: min_snr=10.0 dB, min_occ=50.0%, max_candidates=10, edge_guard_bins=2
+IQ: center=99500000 Hz, fs=1024000 Hz, seconds=10, gain=20 dB

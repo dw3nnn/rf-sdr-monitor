@@ -1,0 +1,9 @@
+IQ Capture Record
+=================
+Timestamp: 2026-01-05T18:52:52
+Center frequency: 88253906 Hz (88.2539 MHz)
+Sample rate: 1024000 Hz
+Duration: 10 s
+Num samples: 10240000
+Format: rtl_sdr unsigned 8-bit interleaved IQ (I,Q,I,Q...)
+Output file: data/iq/iq_88253906.bin

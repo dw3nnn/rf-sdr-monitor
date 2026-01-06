@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data products
+data/raw/
+data/processed/
+data/iq/
+
+# Large binaries
+*.bin
+*.parquet
+
+# Generated figures
+figures/
+
+# OS
+.DS_Store
+Thumbs.db

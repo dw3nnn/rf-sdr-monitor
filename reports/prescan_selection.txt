@@ -1,0 +1,13 @@
+Prescan Selection Summary
+=========================
+Noise floor (median PSD): -34.76 dB
+Min SNR proxy (peak - noise floor): 10.00 dB
+Min occupancy: 40.0%
+Candidates saved to: reports/prescan_candidates.csv
+
+Selected frequency: 88.2539 MHz
+Occupancy: 49.2%
+SNR proxy: 24.26 dB
+Mean power: -25.82 dB
+Peak power: -10.50 dB
+Selection written to: reports/selected_frequency_hz.txt
